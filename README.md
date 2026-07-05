@@ -19,6 +19,5 @@ I'm a Computer Science undergraduate at PAF-IAST. I specialize in building scala
 * **Cloud & Tools:** Vercel, Supabase, Shopify
 
 ### 📫 Let's Connect
-* LinkedIn: [Link to your LinkedIn]
-* Portfolio/Website: [Link to your website]
-* Contact: [Your professional email]
+* LinkedIn: https://www.linkedin.com/in/azlan-khan-khattak-a70223270/
+* Contact: khanazlan192@gmail.com
