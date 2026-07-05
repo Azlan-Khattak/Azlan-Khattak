@@ -1,4 +1,4 @@
-# Hi there, I'm Azlan! 👋
+# Hi there, I'm Azlan!
 
 I'm a Computer Science undergraduate at PAF-IAST. I specialize in building scalable, AI-driven solutions and have a strong passion for full-stack engineering, autonomous agents, and applied cryptography. 
 
