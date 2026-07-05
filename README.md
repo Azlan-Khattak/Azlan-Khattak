@@ -14,7 +14,7 @@ I'm a Computer Science undergraduate at PAF-IAST. I specialize in building scala
 * **KhassKicks:** Custom e-commerce architecture for vintage sneakers.
 
 ### 💻 Tech Stack
-* **Languages:** Python, JavaScript, Dart, SQL
+* **Languages:** Python, JavaScript, C++, C#, Java, SQL
 * **Frameworks & Libraries:** Flask, React, Node.js, Flutter
 * **Cloud & Tools:** Vercel, Supabase, Shopify
 
