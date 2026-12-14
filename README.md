@@ -20,4 +20,4 @@ I'm a Computer Science undergraduate at PAF-IAST. I specialize in building scala
 
 ### 📫 Let's Connect
 * LinkedIn: https://www.linkedin.com/in/azlan-khan-khattak-a70223270/
-* Contact: khanazlan192@gmail.com
+* Contact: B23F0094CS112@paf-iast.edu.pk
